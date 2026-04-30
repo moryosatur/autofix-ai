@@ -1,0 +1,13 @@
+{
+  "name": "AutoFix AI",
+  "description": "Advanced AI-powered vehicle diagnostic and predictive maintenance platform featuring real-time scanning and predictive care.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered diagnostics",
+    "Real-time vehicle scanning",
+    "Predictive maintenance tracking",
+    "Interactive AI repair assistant"
+  ]
+}
